@@ -1,418 +1,149 @@
 # Informer Tech
 
-> **Smart decisions start here.** — Latest tech news, reviews, and expert insights, all in one place.
+> **Smart decisions start here.** — Independent technology news, hands-on product reviews, buying guides, and software discovery at [www.informertech.com](https://www.informertech.com).
 
-[![Website](https://img.shields.io/badge/Website-informertech.com-blue)](https://www.informertech.com)
-[![Status](https://img.shields.io/badge/Status-Active%20Development-green)](https://www.informertech.com)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-[![Contributions](https://img.shields.io/badge/Contributions-Welcome-brightgreen)](CONTRIBUTING.md)
+Informer Tech is an independent digital technology publication and product review platform based in The Netherlands (founded in 2018). It delivers clear, unbiased reporting, benchmark-backed reviews, practical buying guides, and a searchable software directory covering artificial intelligence, cloud computing, cybersecurity, VPNs and online privacy, gaming, consumer electronics, and hardware.
 
 ---
 
-## 📖 Table of Contents
+## Overview
 
-- [Project Title](#-informer-tech)
-- [Description](#-description)
-- [Features](#-features)
-- [Tech Stack](#-tech-stack)
-- [Installation Instructions](#-installation-instructions)
-- [Usage Examples](#-usage-examples)
-- [Project Structure](#-project-structure)
-- [Contributing Guidelines](#-contributing-guidelines)
-- [License Information](#-license-information)
-- [Contact Information](#-contact-information)
+Informer Tech was created to cut through marketing-heavy product coverage and confusing specifications with transparent testing, plain-English explanations, and practical recommendations.
 
----
+### Mission & Core Values
 
-## 📝 Description
-
-**Informer Tech** is a modern technology media platform dedicated to delivering clear, honest, and unbiased information about technology. Founded in 2018 by a group of editors, engineers, and data analysts, the platform was born from a simple frustration: too many "reviews" read like ads, and too many buying guides left readers more confused than informed.
-
-Informer Tech provides comprehensive coverage across all major technology categories — including **AI, smartphones, gaming, cloud computing, consumer electronics, VPNs, audio, and more** — with expert analysis, transparent testing methodologies, and practical buying advice.
-
-### Our Mission
-
-To be your trusted source for clear, unbiased information. We help you make sense of the digital world, whether you want the latest updates or just need practical tips. No matter your experience level, we're here to guide you.
-
-### Our Values
-
-| Value | Description |
-|---|---|
-| **Unbiased Expertise** | We evaluate technology based on merit, not marketing. Strict independence from manufacturers. |
-| **Inclusivity** | Tech is for everyone. We test across diverse use cases and budgets. |
-| **Community-Centric Approach** | Your questions, concerns, and experiences shape our content. |
-| **Innovation with Purpose** | We're interested in how technology can genuinely improve lives and solve problems. |
+- **Accuracy:** Facts, pricing, specifications, and claims are verified against primary sources before publication, with prompt, transparent corrections whenever errors are identified.
+- **Independence:** Editorial decisions are kept strictly separate from advertising, sponsorships, and affiliate partnerships.
+- **Transparency:** Testing methodologies, scoring criteria, monetization models, and disclosures are published openly.
+- **Usefulness:** Content is written for real-world decisions—from everyday consumer gear to enterprise cloud and security tools.
+- **Inclusivity & Community Focus:** Coverage spans diverse use cases and budgets, shaped directly by reader questions and feedback.
 
 ---
 
-## ✨ Features
+## Key Features
 
-- 📰 **Latest Tech News** — Daily updates on the latest technology trends, releases, and industry developments
-- 🔍 **Expert Reviews** — In-depth analysis from industry professionals with years of experience
-- 🛒 **Buying Guides** — Practical, use-case-driven recommendations (remote work, travel, creator rigs, and more)
-- 🤖 **AI Coverage** — Dedicated section for AI tools, platforms, models, and industry news
-- 🎮 **Gaming Content** — Hardware guides, game news, PC build advice, and release predictions
-- 📊 **Transparent Methodologies** — Every review outlines how we test: benchmarks, battery loops, audio measurements, camera scenarios, and more
-- 🔄 **Ongoing Updates** — We revisit picks, track firmware updates, and adjust recommendations as the market evolves
-- ⚡ **Fast, Focused Experience** — Built to get you answers fast. No clutter, no clickbait
-- 📧 **Weekly Newsletter** — Get the latest tech news delivered straight to your inbox (weekly digest, no spam, unsubscribe anytime)
+### Content Formats
 
-### Content Categories
+- **News & Articles** ([`/blog`](https://www.informertech.com/blog)) — Reporting, explainers, and how-to guides across AI, cloud, cybersecurity, VPNs, and emerging tech trends.
+- **In-Depth Reviews** ([`/reviews`](https://www.informertech.com/reviews)) — Hands-on evaluations of hardware, software, and services complete with verdicts, pros and cons, key specifications, and weighted scores.
+- **Buying Guides & Best-Of Lists** ([`/reviews/buying-guides`](https://www.informertech.com/reviews/buying-guides), [`/bestof`](https://www.informertech.com/bestof)) — Ranked, use-case-driven recommendations across price tiers and categories.
+- **Alternatives** (`/alternatives/:slug`) — Curated guides to alternative products and tools for different budgets, workflows, or privacy requirements.
+- **Deals** (`/deal/:slug`) — Notable discounts and offers on hardware and software.
+- **Gaming** ([`/gaming`](https://www.informertech.com/gaming)) — Video game news, strategy guides, esports coverage, and gaming hardware coverage.
+- **Discover Directory** ([`/discover`](https://www.informertech.com/discover)) — A searchable directory of software, apps, and online tools organized by category, tags, and pricing model for side-by-side comparison.
 
-| Category | Coverage |
-|---|---|
-| 📱 Phones | Smartphone reviews, comparisons, and buying advice |
-| ☁️ Cloud | Cloud computing news, comparisons, and guides |
-| 🤖 AI | AI tools, platforms, models, and industry analysis |
-| 📺 TVs | Television reviews and display technology guides |
-| 🎧 Audio | Headphones, speakers, and audio gear reviews |
-| 💰 Deals | Curated tech deals and savings |
-| 🎮 Gaming | Gaming hardware, news, and PC build guides |
-| 🔒 VPN | Privacy tools, VPN comparisons, and security guides |
+### Topic Categories
 
----
+Browse all topics at [`/categories`](https://www.informertech.com/categories), including:
 
-## 🛠 Tech Stack
+- **AI:** AI Applications, AI Tools & Platforms, AI Industry News
+- **Gaming:** Gaming Guides, Gaming News, Esports
+- **Reviews:** Hardware Reviews, Software Reviews, Budget Picks, Buying Guides
+- **Cloud:** Cloud Services, Servers & Storage, Edge Computing
+- **Guides:** Installation Guides, Troubleshooting, Beginner Guides
+- **Trends:** Industry News, Product Launches, Future Predictions
+- **Consumer Electronics:** Phones, Audio, TVs
+- **Hardware:** PC Components, Wearables and IoT, Build Guides
+- **Best Of:** Best Apps, Best CPUs, Best Phones
+- **Additional Verticals:** Cybersecurity, Network & VPN, Software Development, Fintech, Business & Career, Deals, Entertainment
 
-Informer Tech is built as a **modern React-powered experience** designed to be fast, accessible, and easy to navigate.
+### Reader Experience
 
-| Layer | Technology |
-|---|---|
-| **Frontend** | React |
-| **Content Management** | Headless CMS (studio.informertech.com) |
-| **Image Optimization** | On-demand image processing & delivery pipeline |
-| **Deployment** | Cloud-hosted with CDN |
-
-> **Note:** The platform is in active development with new pages and features rolling out regularly.
+- **Site-Wide Search:** Accessible from the navigation bar (`/search?q=...`) to search articles, reviews, and guides.
+- **Light / Dark / Auto Theme Switcher:** Respects OS color-scheme preferences (`prefers-color-scheme`) with persistent user toggle support.
+- **Grid / List View Toggle:** Persistent layout preference for browsing article listings.
+- **Author Profiles:** Every article includes an author byline linking to the writer's profile ([`/authors`](https://www.informertech.com/authors)).
+- **Weekly Newsletter:** Curated weekly tech news, reviews, and buying guides ([`/newsletter`](https://www.informertech.com/newsletter)), with no spam and one-click unsubscribe.
 
 ---
 
-## 📦 Installation Instructions
+## How It Works
 
-### Prerequisites
+Informer Tech documents its editorial and evaluation framework publicly on [How We Test](https://www.informertech.com/how-we-test) and [Editorial Policy](https://www.informertech.com/editorial-policy).
 
-Before you begin, ensure you have the following installed:
+### 4-Step Testing Process
 
-- **Node.js** ≥ 18.x — [Download here](https://nodejs.org/)
-- **npm** ≥ 9.x (comes bundled with Node.js) or **Yarn** ≥ 1.22
-- **Git** — [Download here](https://git-scm.com/downloads)
+1. **Product Selection:** Products are chosen based on market research, trend analysis, reader surveys/feedback, industry expert recommendations, and manufacturer launches.
+2. **Initial Setup:** Devices and software are unboxed, configured, updated, and documented from a real first-time user perspective, including packaging and accessories.
+3. **Comprehensive Testing:** Standardized performance benchmarks, extended real-world usage, stress and durability checks, and side-by-side competitor comparisons.
+4. **Analysis & Review:** Data compilation, multi-reviewer team discussion, weighted scoring, and editorial review prior to publication.
 
-### Step 1: Clone the Repository
+### Dedicated Testing Lab
 
-```bash
-git clone https://github.com/informertech/informertech.git
-cd informertech
-```
+Hardware and electronics evaluations are supported by lab equipment including:
 
-### Step 2: Install Dependencies
+- **Anechoic Chamber** — Acoustically isolated audio testing
+- **Thermal Imaging Camera** — Heat distribution analysis
+- **Color Calibration Tools** — Display accuracy and color gamut measurement
+- **Battery Testing Rigs** — Automated battery life testing
+- **Network Analyzers** — Connectivity and network performance evaluation
+- **Professional Cameras** — Product photography and video production
 
-Using npm:
+### Scoring System
 
-```bash
-npm install
-```
+Products are scored on a 5-point scale across six criteria—**Performance**, **Design**, **Features**, **Value**, **User Experience**, and **Reliability**—weighted by product category and audience:
 
-Or using Yarn:
+| Score | Verdict |
+| :--- | :--- |
+| **5.0** | Exceptional |
+| **4.0–4.9** | Excellent |
+| **3.0–3.9** | Good |
+| **2.0–2.9** | Fair |
+| **1.0–1.9** | Poor |
 
-```bash
-yarn install
-```
+### Editorial Independence & Monetization
 
-### Step 3: Set Up Environment Variables
-
-Create a `.env` file in the root directory based on the provided `.env.example`:
-
-```bash
-cp .env.example .env
-```
-
-Configure the following variables:
-
-```env
-# Content Management
-CMS_API_URL=https://studio.informertech.com
-CMS_API_TOKEN=your_cms_api_token_here
-
-# Image Service
-IMAGE_SERVICE_URL=https://www.informertech.com/cgi/image
-
-# Site Configuration
-SITE_URL=https://www.informertech.com
-NODE_ENV=development
-```
-
-### Step 4: Start the Development Server
-
-Using npm:
-
-```bash
-npm run dev
-```
-
-Or using Yarn:
-
-```bash
-yarn dev
-```
-
-The development server will start at `http://localhost:3000`.
-
-### Step 5: Build for Production
-
-```bash
-npm run build
-npm run start
-```
+Informer Tech is free to read and funded through third-party display advertising, clearly labeled sponsored content, and affiliate links (including programs such as Amazon Associates, Best Buy, B&H Photo, Newegg, Target, and software/VPN partners). Reviews are never paid for, manufacturers cannot approve coverage in advance, and affiliate commissions do not influence scores or recommendations. See the [Affiliate Disclosure](https://www.informertech.com/affiliate-disclosure) for full details.
 
 ---
 
-## 🚀 Usage Examples
+## Feeds, Discovery & Machine-Readable Endpoints
 
-### Browsing Content by Category
+Informer Tech exposes several public feeds and machine-readable endpoints for syndication, search indexing, and AI/LLM consumption:
 
-Visit the homepage to see the latest articles, editor's picks, and featured content. Navigate to specific categories using the category navigation:
-
-```
-https://www.informertech.com/ai           → AI tools & platforms
-https://www.informertech.com/gaming       → Gaming news & hardware
-https://www.informertech.com/cloud        → Cloud computing
-https://www.informertech.com/deals        → Curated tech deals
-https://www.informertech.com/latest       → All latest articles
-https://www.informertech.com/categories   → Browse all categories
-```
-
-### Subscribing to the Newsletter
-
-Join the community to receive a weekly digest of tech news, reviews, and exclusive insights:
-
-```bash
-# Newsletter signup is available on the homepage
-# URL: https://www.informertech.com/#newsletter
-```
-
-### Fetching Latest Articles (API Example)
-
-If the project exposes an API for content retrieval:
-
-```javascript
-// Example: Fetch latest articles
-const response = await fetch('https://www.informertech.com/api/articles/latest');
-const articles = await response.json();
-
-articles.forEach(article => {
-  console.log(`${article.title} — ${article.date}`);
-  console.log(`Read more: ${article.url}\n`);
-});
-```
-
-### Running Tests
-
-```bash
-# Run all tests
-npm test
-
-# Run tests in watch mode
-npm run test:watch
-
-# Generate coverage report
-npm run test:coverage
-```
-
-### Linting & Formatting
-
-```bash
-# Run linter
-npm run lint
-
-# Auto-fix linting issues
-npm run lint:fix
-
-# Format code
-npm run format
-```
+| Resource | URL / Pattern | Description |
+| :--- | :--- | :--- |
+| **RSS Feed** | [`https://www.informertech.com/rss.xml`](https://www.informertech.com/rss.xml) | Site-wide RSS syndication feed |
+| **XML Sitemap** | [`https://www.informertech.com/sitemap.xml`](https://www.informertech.com/sitemap.xml) | Primary sitemap index (with dedicated sitemaps for posts, pages, categories, authors, and Discover) |
+| **LLMs Summary** | [`https://www.informertech.com/llms.txt`](https://www.informertech.com/llms.txt) | Structured site summary for LLMs and AI agents |
+| **LLMs Full** | [`https://www.informertech.com/llms-full.txt`](https://www.informertech.com/llms-full.txt) | Extended LLM-readable site index |
+| **Agent Resource Discovery** | [`https://www.informertech.com/.well-known/ard.json`](https://www.informertech.com/.well-known/ard.json) | JSON discovery document linked via `<link rel="ard">` |
+| **Markdown Article Endpoints** | `/{post,review,best,deal,alternatives,games,discover}/:slug/index.md` | Clean Markdown versions of published content pages |
 
 ---
 
-## 📁 Project Structure
+## Contributing & Editorial Submissions
 
-```
-informertech/
-├── public/                  # Static assets (favicon, robots.txt, etc.)
-├── src/
-│   ├── components/          # Reusable UI components
-│   │   ├── ArticleCard/
-│   │   ├── CategoryNav/
-│   │   ├── Newsletter/
-│   │   └── ...
-│   ├── pages/               # Page-level components/routes
-│   │   ├── index.js         # Homepage
-│   │   ├── article/
-│   │   ├── category/
-│   │   ├── contact/
-│   │   └── about/
-│   ├── hooks/               # Custom React hooks
-│   ├── utils/               # Utility functions
-│   ├── styles/              # Global styles & theme
-│   ├── services/            # API & CMS integration
-│   └── data/                # Static data & configurations
-├── .env.example             # Environment variable template
-├── .gitignore
-├── package.json
-├── CONTRIBUTING.md
-├── LICENSE
-└── README.md
-```
+- **Reporting Corrections:** If you spot an inaccuracy in an article, email [editorial@informertech.com](mailto:editorial@informertech.com) or submit a report via the [Contact page](https://www.informertech.com/contact) with the article URL, details of the issue, and a supporting source.
+- **Guest Contributions:** Informer Tech occasionally accepts high-quality guest articles from industry experts. Submit writing samples and proposed topics through the [Contact page](https://www.informertech.com/contact); all accepted submissions undergo full editorial review.
+- **Advertising & Partnerships:** Brand marketers and partners can explore display, sponsored content, and newsletter options on the [Advertise page](https://www.informertech.com/advertise) or email [business@informertech.com](mailto:business@informertech.com).
 
 ---
 
-## 🤝 Contributing Guidelines
+## License & Legal
 
-We welcome contributions from the community! Whether it's fixing a bug, improving documentation, suggesting features, or reporting errors in our content — we appreciate your help.
+All website content, branding, trademarks, and application code in this repository are **proprietary** (`"private": true` in `package.json`).
 
-### Ways to Contribute
+**© Informer Tech · All rights reserved.**
 
-- 🐛 **Report bugs** — Open an issue describing the problem with steps to reproduce
-- ✨ **Suggest features** — Propose new features or enhancements
-- 📝 **Improve documentation** — Fix typos, add examples, or clarify instructions
-- 💻 **Submit code** — Fix bugs or implement features via pull requests
-- 📰 **Report content errors** — Email us with the article URL and details about the error
-- 🗣️ **Share feedback** — Tell us what topics matter most to you
+For full site terms, disclosures, and privacy practices, refer to:
 
-### Contribution Workflow
-
-1. **Fork** the repository
-2. **Create a feature branch** from `main`:
-
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-
-3. **Make your changes** and commit with clear, descriptive messages:
-
-   ```bash
-   git commit -m "feat: add dark mode toggle to article pages"
-   ```
-
-   We follow the [Conventional Commits](https://www.conventionalcommits.org/) specification:
-
-   | Type | Description |
-   |---|---|
-   | `feat` | A new feature |
-   | `fix` | A bug fix |
-   | `docs` | Documentation changes |
-   | `style` | Code style changes (formatting, etc.) |
-   | `refactor` | Code refactoring without behavior changes |
-   | `test` | Adding or updating tests |
-   | `chore` | Maintenance tasks |
-
-4. **Push** to your fork:
-
-   ```bash
-   git push origin feature/your-feature-name
-   ```
-
-5. **Open a Pull Request** against the `main` branch with:
-   - A clear title and description
-   - Reference to any related issues (`Closes #123`)
-   - Screenshots or recordings for UI changes
-
-### Code Style Guidelines
-
-- Follow the existing ESLint and Prettier configurations
-- Write meaningful commit messages
-- Keep pull requests focused — one feature or fix per PR
-- Add or update tests for new functionality
-- Ensure all tests pass before submitting: `npm test`
-
-### Reporting Issues
-
-When opening an issue, please include:
-
-- **Description**: Clear description of the issue
-- **Steps to reproduce**: Detailed steps to recreate the problem
-- **Expected behavior**: What you expected to happen
-- **Actual behavior**: What actually happened
-- **Environment**: OS, browser, Node.js version
-- **Screenshots**: If applicable
+- [Editorial Policy](https://www.informertech.com/editorial-policy)
+- [How We Test](https://www.informertech.com/how-we-test)
+- [Affiliate Disclosure](https://www.informertech.com/affiliate-disclosure)
+- [Privacy Policy](https://www.informertech.com/privacy-policy)
+- [Terms of Use](https://www.informertech.com/terms)
+- [Cookies Policy](https://www.informertech.com/cookies-policy)
 
 ---
 
-## 📄 License Information
+## Contact & Support
 
-This project is licensed under the **MIT License**.
-
-```
-MIT License
-
-Copyright (c) 2018–2026 Informer Tech
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-See the full license text in the [LICENSE](LICENSE) file.
-
----
-
-## 📬 Contact Information
-
-We'd love to hear from you! Our team typically responds within **24 hours**.
-
-| Channel | Details |
-|---|---|
-| 🌐 **Website** | [https://www.informertech.com](https://www.informertech.com) |
-| 📧 **Contact Page** | [https://www.informertech.com/contact](https://www.informertech.com/contact) |
-| 📖 **About Page** | [https://www.informertech.com/about](https://www.informertech.com/about) |
-| 🐛 **GitHub Issues** | [https://github.com/informertech/informertech/issues](https://github.com/informertech/informertech/issues) |
-
-### Contact Topics
-
-- **Report an error in an article** — Email us with the article URL and details about the error. We take accuracy seriously and will investigate and issue corrections promptly.
-- **Guest post inquiries** — Reach out via the contact page for guest posting opportunities.
-- **Advertising & partnerships** — Contact us for advertising and collaboration opportunities.
-- **General feedback** — We actively engage with our community to address the topics that matter most to real users.
-
-### Team Structure
-
-| Team | Responsibilities |
-|---|---|
-| **Editorial** | Seasoned journalists and category specialists who test, compare, and verify claims, then translate findings into plain English |
-| **Engineering** | Developers crafting a responsive, reliable site experience with quick load times, intuitive navigation, and robust search |
-| **Data & Research** | Analysts who build testing frameworks, benchmark performance, and track price histories to surface real value |
-| **Community & Support** | Listening to your questions and feedback to inform our guides and shape what we test next |
-
----
-
-## 🙏 Acknowledgments
-
-- Our editorial team for their dedication to unbiased, transparent reviews
-- The engineering team for building a fast, accessible platform
-- Our community of readers whose feedback shapes everything we do
-- The open-source projects that power our development workflow
-
----
-
-<p align="center">
-  <strong>informertech.com</strong> — Smart decisions start here.
-</p>
-
-<p align="center">
-  Made with care by the Informer Tech team · © 2018–2026
-</p>
+- **Website:** [https://www.informertech.com](https://www.informertech.com)
+- **Contact Form:** [https://www.informertech.com/contact](https://www.informertech.com/contact) *(General Inquiry, Press & Media, Product Review Request, Partnership, Technical Support, Feedback — typical response within 24 hours)*
+- **General & Terms Inquiries:** [contact@informertech.com](mailto:contact@informertech.com)
+- **Editorial & Corrections:** [editorial@informertech.com](mailto:editorial@informertech.com)
+- **Testing Methodology:** [testing@informertech.com](mailto:testing@informertech.com)
+- **Advertising & Partnerships:** [business@informertech.com](mailto:business@informertech.com)
 
 ---
